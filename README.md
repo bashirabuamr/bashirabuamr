@@ -16,6 +16,7 @@ If you're building something that matters, [let's talk](https://calendar.app.goo
 
 | Client	| Project Name	| Date	| Report	| Type      |Language |
 |-----------|---------------|-------|-----------|-----------|---------|
+| [FiveNorth](https://docs.fivenorth.io/)	|Loop Wallet 	|July 2026	|[↗️](reports/260729_VBH<>FiveNorth_Loop_Wallet_Public_Summary_Audit_Report.pdf) |	Audit & Penetration Test  | JavaScript |
 | [Mezo](https://www.mezo.org/)	|Mezo SafetyBuffer	|February 2026	|Private |	Smart Contracts  | Solidity |
 | [Mezo](https://www.mezo.org/)	|Mezo Earn Smart Contracts	|January 2026	|[:page_facing_up:](reports/260130_Defense_by_Thesis-Mezo_Earn_Final_Audit_Report.pdf) |	Voting Escrow System  | Solidity |
 |[Threshold](https://threshold.network/)|	setRebateStaking	| December 2025	| [:page_facing_up:](reports/251212_Defense_by_Thesis-tLabs_setRebateStaking_Final_Audit_Report.pdf)	|  Smart Contracts | Solidity |
@@ -108,3 +109,5 @@ If you're building something that matters, [let's talk](https://calendar.app.goo
 | [Equilibrium](https://equilibrium.io/en)	| Vanilla Contracts	| March 2021	| [:page_facing_up:](reports/LeastAuthority_Equilibrium_Vanilla_Contracts_Final_Audit_Report.pdf)	| Smart Contracts | Rust |
 | [SSV Labs](https://ssvlabs.io/)	| Blox Staking Wallet	| March 2021	| [:page_facing_up:](reports/LeastAuthority_Blox_Staking_Wallet_Final_Audit_Report.pdf)	| Wallet | TypeScript |
 | [Harvest Finance](https://www.harvest.finance/)	| Harvest Smart Contracts	| February 2021	| [:page_facing_up:](reports/LeastAuthority_Harvest_Finance_Harvest_Smart_Contracts_Final_Audit_Report.pdf)	| Smart Contracts | Solidity |
+
+And many more that are private!
